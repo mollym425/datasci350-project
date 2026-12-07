@@ -74,19 +74,32 @@ colors = {"Mexico": "green", "United States": "blue"}
 
 fig, ax = plt.subplots(1, 2, figsize=(12, 5))
 
+gdp_perc_change = {}
+mort_perc_change = {}
+
 for country, subset in data.groupby("country"):
+
+    # GDP Percent Change
+    gdp_2000 = subset[subset["year"]==2000]["gdp_per_capita"].item()
+    gdp_2024 = subset[subset["year"]==2024]["gdp_per_capita"].item()
+    gdp_perc_change[country] = round((gdp_2024-gdp_2000)/gdp_2000*100, 2)
+
+    # Infant Mortality Percent Change
+    mort_2000 = subset[subset["year"]==2000]["infant_mortality"].item()
+    mort_2024 = subset[subset["year"]==2024]["infant_mortality"].item()
+    mort_perc_change[country] = round((mort_2024-mort_2000)/mort_2000*100, 2)
 
     ax[0].plot(subset["year"], subset["gdp_per_capita"], marker="o", markersize=3, label=country, color=colors[country])
     ax[1].plot(subset["year"], subset["infant_mortality"], marker="o", markersize=3, label=country, color=colors[country])
 
-    # GDP
+    # GDP Line Graph
     ax[0].set_xlabel("Year")
     ax[0].set_ylabel("GDP per capita (constant 2015 US $)")
     ax[0].set_title("GDP per Capita, 2000 to 2024")
     ax[0].legend()
     ax[0].grid(alpha=0.3)
 
-    # Infant Mortality
+    # Infant Mortality Line Graph
     ax[1].set_xlabel("Year")
     ax[1].set_ylabel("Infant (under 1) deaths per 1,000 live births")
     ax[1].set_title("Infant Mortality Rate, 2000 to 2024")
@@ -97,7 +110,7 @@ plt.tight_layout()
 plt.show()
 ```
 
-@fig-1 visualizes the GDP per capita, measured using constant 2015 U.S. dollars to account for inflation and population size, and infant mortality rates, measured as deaths under one year of age per 1,000 live births, from 2000 to 2024 for Mexico and the United States. It shows a relatively steadily increasing GDP per capita for the United States, and a relatively stable GDP per capita for Mexico from 2000 to 2024. The United States consistently has a substantially higher GDP per capita than Mexico. Both countries experienced declines in GDP per capita around 2008 and 2020. Infant mortality rates declined in both countries from 2000 to 2024, with Mexico experiencing a much greater decline than the United States. Despite this, Mexico's infant mortality rate is consistently higher than the United States'.
+@fig-1 visualizes the GDP per capita, measured using constant 2015 U.S. dollars to account for inflation and population size, and infant mortality rates, measured as deaths under one year of age per 1,000 live births, from 2000 to 2024 for Mexico and the United States. It shows a relatively steadily increasing GDP per capita for the United States, and a relatively stable GDP per capita for Mexico from 2000 to 2024. This is supported by the percent changes in GDP from 2000 to 2024 for the United States and Mexico, which are `{python} gdp_perc_change["United States"]`% and `{python} gdp_perc_change["Mexico"]`%, respectively. The United States consistently has a substantially higher GDP per capita than Mexico. Both countries experienced declines in GDP per capita around 2008 and 2020. Infant mortality rates declined in both countries from 2000 to 2024, with Mexico experiencing a much greater decline than the United States. This is again reflected by the percent changes in infant mortality rate from 2000 to 2024 for the United States and Mexico, which are `{python} mort_perc_change["United States"]`% and `{python} mort_perc_change["Mexico"]`%, respectively. Despite this, Mexico's infant mortality rate is consistently higher than the United States'.
 
 ```{python}
 #| label: fig-2
