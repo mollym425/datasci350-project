@@ -168,7 +168,7 @@ These findings suggest that while economic development is associated with improv
 - Molly: I did not use AI during the portions I completed for our project.
 - Mia: I used ChatGPT to check my sections for grammar issues, and to double check that the conclusion covered the extent of our research question and analysis. 
 - Meghana: I used ChatGPT to check my writing and make sure the limitations that I included were applicable to our project.
-- Aaira: 
+- Aaira: I used Claude to help me check the code for my portion
 
 # Contribution statement
 
