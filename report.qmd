@@ -37,7 +37,7 @@ How is GDP per capita associated with infant mortality rates in Mexico and the U
 
 Infant mortality rates are an important indicator of a country's overall health, economic development, and access to healthcare. By exploring the relationship between GDP per capita and infant mortality rates in Mexico and the United States from the 21st century thus far, we can gain insight into how economic growth is associated with health outcomes. Comparing these two countries can also help identify whether differences in economic conditions contribute to disparities in infant mortality rates. 
 
-Our findings suggest that although higher GDP per capita is generally associated with lower infant mortality rates, differences in the relationship between Mexico and United States indicate that economic growth alone does not fully explain improvements in infant mortality.
+Our findings suggest that although higher GDP per capita is generally associated with lower infant mortality rates, differences in the relationship between Mexico and theUnited States indicate that economic growth alone does not fully explain improvements in infant mortality.
 
 
 # Data
@@ -159,11 +159,13 @@ plt.show()
 
 # Limitations
 
-Although our analysis shows a negative relationship between GDP per capita and infant morality rates in both Mexico and the United States, a limitation is that the relationship that is observed between the two indicator does not convey causation. Both the GDP per capita and infant mortality rates had changed over time, which makes it difficult to determine if the decline in infant mortality rates is due to economic growth or other changes that had occurred during this time.
+Although our analysis shows a negative relationship between GDP per capita and infant mortality rates in both Mexico and the United States, a limitation is that the relationship that is observed between the two indicators does not convey causation. Both the GDP per capita and infant mortality rates had changed over time, which makes it difficult to determine if the decline in infant mortality rates is due to economic growth or other changes that had occurred during this time.
 
-Another limitation is that our analysis doesn't account for other factors that can affect infant mortality rates such as access to health care and government healthcare policies. This could explain who Mexico had a signficant decline in infant mortality rates even though it had only a small increase in GDP per capita. 
+Another limitation is that our analysis doesn't account for other factors that can affect infant mortality rates such as access to health care and government healthcare policies. This could explain why Mexico had a significant decline in infant mortality rates even though it had only a small increase in GDP per capita. 
 
-Also, the GDP per capita and infant mortality rates are considered at the national level. The GDP per capita and infant mortality rates don't account for invidual differences such as income distribution within each country or differences in indivudals from different socioeconomic backgrounds. Thus, the relationship that is observed cannot accurately describe the relationship at an individual level.
+Also, the GDP per capita and infant mortality rates are considered at the national level. The GDP per capita and infant mortality rates don't account for individual differences such as income distribution within each country or differences in individuals from different socioeconomic backgrounds. Thus, the relationship that is observed cannot accurately describe the relationship at an individual level.
+
+Finally, our analysis was limited to only two countries from the period 2000 to 2024. Mexico and the United States have different economic conditions, healthcare systems, and socioeconomic characteristics. This causes our observed relationships between the two countries to not be applicable to other countries. Further research could include more countries and indicators determine the extent to which economic growth is associated with decreases in infant mortality rates.
 
 # Conclusion
 
