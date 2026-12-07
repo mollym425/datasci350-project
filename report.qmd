@@ -35,16 +35,16 @@ Aim for 1,500 to 2,500 words, not counting code.
 
 How is GDP per capita associated with infant mortality rates in Mexico and the United States from 2000 to 2024, and to what extent does this relationship differ between the two countries?
 
-Infant mortality rates are an important indicator of a country's overall health, economic development, and access to healthcare. By exploring the relationship between GDP per capita and infant mortality rates in Mexico and the United States from the 21st century thus far, we can gain insight into how economic growth is associated with health outcomes. Comparing these two countries can also help identify whether differences in economic conditions contribute to disparities in infant mortality rates. 
+Infant mortality rates are an important indicator of a country's overall health, economic development, and access to healthcare. By exploring the relationship between GDP per capita and infant mortality rates in Mexico and the United States over the first two decades of the 21st century, we can gain insight into how economic growth is associated with health outcomes. Comparing these two countries can also help identify whether differences in economic conditions contribute to disparities in infant mortality rates. 
 
-Our findings suggest that although higher GDP per capita is generally associated with lower infant mortality rates, differences in the relationship between Mexico and theUnited States indicate that economic growth alone does not fully explain improvements in infant mortality.
+Our findings suggest that although higher GDP per capita is generally associated with lower infant mortality rates, differences in this relationship between Mexico and the United States indicate that economic growth alone does not fully explain improvements in infant mortality rates.
 
 
 # Data
 
-Our data comes from the World Bank API, utilizing the infant mortality indicator (SP.DYN.IMRT.IN) and the GDP per capita indicator (NY.GDP.PCAP.KD). We selected data from the United States and Mexico from 2000 to 2024. The mortality rate is measured in units of per 1,000 live births, while GDP per capita is measured in comparison to the US dollar in 2015. Our dataset has 50 rows, each representing a country's indactors in a given year. There is no missing data.
+Our data comes from the World Bank API, utilizing the infant mortality indicator (SP.DYN.IMRT.IN) and the GDP per capita indicator (NY.GDP.PCAP.KD). We selected data for the United States and Mexico from 2000 to 2024. The infant mortality rate is measured in deaths per 1,000 live births, while GDP per capita is measured constant 2015 US dollars. Our dataset contains 50 rows, each representing a country's indactors in a given year. There are no missing data values.
 
-The data reached this report through the script in `scripts/pull_data.py` which pulled the data we required for our analysis and saved it in the `data/raw/` folder. Our `scripts/pull_data.py` file specified the countries, years, and indcators we needed to obtain relevant data for our project. From there, our analysis and this report utilize the data in `data/raw/`, rather than calling the API again. 
+The data used in this report was obtained through the script in `scripts/pull_data.py`, which pulled the data required for our analysis and saved it in the `data/raw/` folder. Our `scripts/pull_data.py` file specified the countries, years, and indicators we needed to obtain relevant data for our project. From there, our analysis and this report utilize the data in `data/raw/` rather than calling the API again. This process improves the reproducibility of our analysis by ensuring that the report consistently uses the same dataset without relying on repeated API calls.
 
 
 
@@ -169,11 +169,11 @@ Finally, our analysis was limited to only two countries from the period 2000 to 
 
 # Conclusion
 
-Overall, our analysis finds a negative relationship between GDP per capita and infant mortality rates in both Mexico and the United States from 2000 to 2024.
+Overall, our analysis finds a negative relationship between GDP per capita and infant mortality rates in both Mexico and the United States from 2000 to 2024. In both countries, infant mortality rates generally declined as GDP per capita increased, supporting the association between economic development and improved health outcomes.
 
-However, the extent of this relationship differs between the two countries. Although the United States experienced greater economic growth and consistently had lower infant mortality rates, Mexico experienced a substantially greater decline in infant mortality rates despite relatively little economic growth. Additionally, infant mortality rates in the United States remained relatively constant in recent years despite continued increases in GDP per capita.
+However, the strength of this relationship differs between the two countries. Although the United States experienced greater economic growth and consistently had lower infant mortality rates, Mexico experienced a substantially greater decline in infant mortality rates despite relatively limited economic growth. Additionally, infant mortality rates in the United States have remained relatively constant in recent years despite continued increases in GDP per capita. This suggests that increases in GDP per capita may be associated with smaller improvements in infant mortality rates in countries that already have relatively low infant mortality rates.
 
-These findings suggest that while economic development is associated with improved health outcomes, economic growth alone does not fully explain reductions in infant mortality rates. Future research and next steps could incorporate additional indicators, such as access to healthcare, education, and income inequality, to better understand the factors contributing to improvements in infant mortality rates.
+These findings suggest that while economic development is associated with improved health outcomes, economic growth alone does not fully explain reductions in infant mortality rates. It is also important to acknowledge that our analysis only examines the relationship between two indicators, and therefore, cannot establish a causal relationship between GDP per capita and infant mortality rates. Future research and next steps could incorporate additional indicators, such as access to healthcare, education, and income inequality, to better understand the factors contributing to improvements in infant mortality rates. Expanding this analysis to include additional countries at varying levels of economic development could also help determine whether the patterns observed in Mexico and the United States are consistent on a global scale.
 
 # Use of AI
 
@@ -184,6 +184,8 @@ editing prose.
 Every group member must be able to explain any part of this submission.
 
 Meghana: I used ChatGPT to check my writing and make sure the limitations that I included were applicable to our project.
+
+Mia: I used ChatGPT to check my sections for grammar issues, and to double check that the conclusion covered the extent of our research question and analysis. 
 
 # Contribution statement
 
