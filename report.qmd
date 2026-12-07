@@ -1,5 +1,5 @@
 ---
-title: "Exploring Relationahips between Infant Mortality in The United States and Mexico"
+title: "Exploring Relationships between GDP per Capita and Infant Mortality in The United States and Mexico"
 subtitle: "DATASCI 350: Data Science Computing"
 author:
   - "Molly Murphy"
@@ -168,11 +168,11 @@ These findings suggest that while economic development is associated with improv
 - Molly: I did not use AI during the portions I completed for our project.
 - Mia: I used ChatGPT to check my sections for grammar issues, and to double check that the conclusion covered the extent of our research question and analysis. 
 - Meghana: I used ChatGPT to check my writing and make sure the limitations that I included were applicable to our project.
-- Aira: 
+- Aaira: 
 
 # Contribution statement
 
 - Molly: wrote the pull script, visualization 1 code and description 
 - Mia: wrote the research question data, and conclusion sections
-- Aira: visualization 2 and analysis
+- Aaira: visualization 2 and analysis
 - Meghana: wrote the methods and limitations sections
