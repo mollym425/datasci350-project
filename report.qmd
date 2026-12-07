@@ -19,18 +19,6 @@ execute:
   warning: false
 ---
 
-<!--
-How to use this file.
-
-Replace every section below with your own work. Keep the section
-headings, because they match the grading rubric.
-
-"echo: true" in the header above shows your code in the rendered
-report. The rubric asks for visible code, so leave that setting alone.
-
-Aim for 1,500 to 2,500 words, not counting code.
--->
-
 # Research question
 
 How is GDP per capita associated with infant mortality rates in Mexico and the United States from 2000 to 2024, and to what extent does this relationship differ between the two countries?
@@ -44,8 +32,7 @@ Our findings suggest that although higher GDP per capita is generally associated
 
 Our data comes from the World Bank API, utilizing the infant mortality indicator (SP.DYN.IMRT.IN) and the GDP per capita indicator (NY.GDP.PCAP.KD). We selected data from the United States and Mexico from 2000 to 2024. The mortality rate is measured in units of per 1,000 live births, while GDP per capita is measured in comparison to the US dollar in 2015. Our dataset has 50 rows, each representing a country's indactors in a given year. There is no missing data.
 
-The data reached this report through the script in `scripts/pull_data.py` which pulled the data we required for our analysis and saved it in the `data/raw/` folder. Our `scripts/pull_data.py` file specified the countries, years, and indcators we needed to obtain relevant data for our project. From there, our analysis and this report utilize the data in `data/raw/`, rather than calling the API again. 
-
+The data reached this report through the `scripts/pull_data_gdp.py` and `scripts/pull_data_mort.py` scripts which pulled the data we required for our analysis and saved it in the `data/raw/` folder. Our `scripts/pull_data_gdp.py` and `scripts/pull_data_mort.py` files specified the countries, years, and indcators we needed to obtain relevant data for our project. From there, our analysis and this report utilize the data in `data/raw/`, specifically `data/raw/gdp_per_capita.csv` and `data/raw/infant_mortality.csv`, rather than calling the API again. 
 
 
 # Methods
@@ -57,17 +44,6 @@ For the first visualization, we used Matplotlib to create two line graphs that e
 For the second visualization, we created two scatterplots for Mexico and the United States to look at the relationship between GDP per capita and infant mortality rates within each country. Each point represents the GDP per capita and infant mortality rate for a given year. We used NumPy to calculate the slope and intercept of a linear trend line for each country to determine the direction of the relationship between the two indicators. Also, we specifically labelled the first and last years for a visualization of how the relationship changed over time.
 
 # Results
-
-::: {.callout-warning}
-## Demo chunk: delete this section and replace it with your own work
-
-Everything between here and the end of this section is example code. It
-exists so that you can build the container and see something render on
-day one. Remove it once your own analysis works.
-:::
-
-The chunk below reads the saved snapshot in `data/raw/`, not the live
-API, and draws one line chart.
 
 ```{python}
 # | label: fig-1
@@ -122,7 +98,7 @@ plt.tight_layout()
 plt.show()
 ```
 
-@fig-1 shows a relatively steady increasing GDP per capita for the United States, and a relatively stable GDP per capita for Mexico from 2000 to 2024. The United States consistently has a substantially higher GDP per capita than Mexico. Both countries experienced declines in GDP per capita around 2008 and 2020. Infant mortality rates declined in both countries from 2000 to 2024, with Mexico experiencing a much greater decline than the United States. Despite this, Mexico's infant mortality rate is consistently higher than the United States'.
+@fig-1 visualizes the GDP per capita, measured using constant 2015 U.S. dollars to account for inflation and population size, and infant mortality rates, measured as deaths under one year of age per 1,000 live births, from 2000 to 2024 for Mexico and the United States. It shows a relatively steadily increasing GDP per capita for the United States, and a relatively stable GDP per capita for Mexico from 2000 to 2024. The United States consistently has a substantially higher GDP per capita than Mexico. Both countries experienced declines in GDP per capita around 2008 and 2020. Infant mortality rates declined in both countries from 2000 to 2024, with Mexico experiencing a much greater decline than the United States. Despite this, Mexico's infant mortality rate is consistently higher than the United States'.
 
 ```{python}
 #| label: fig-2
@@ -177,17 +153,14 @@ These findings suggest that while economic development is associated with improv
 
 # Use of AI
 
-State how your group used AI tools. Name each tool. Say which parts of
-the work it touched, for example drafting code, debugging an error, or
-editing prose.
-
-Every group member must be able to explain any part of this submission.
-
-Meghana: I used ChatGPT to check my writing and make sure the limitations that I included were applicable to our project.
+- Molly: I did not use AI during the portions I completed for our project.
+- Mia: 
+- Meghana: I used ChatGPT to check my writing and make sure the limitations that I included were applicable to our project.
+- Aira: 
 
 # Contribution statement
 
-- Molly: wrote the pull script, cleaned the data, visualization 1
+- Molly: wrote the pull script, visualization 1 code and description 
 - Mia: wrote the research question data, and conclusion sections
 - Aira: visualization 2 and analysis
 - Meghana: wrote the methods and limitations sections
